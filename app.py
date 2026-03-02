@@ -41,7 +41,7 @@ st.info("""
 Optimized for IT, telecom, and technology professionals.
 
 You can paste:
-- LinkedIn profile
+- LinkedIn profile (Don't put the profile URL , only paste the summary)
 - Resume
 - OR describe your skills, current role, work, and industry
 """)
